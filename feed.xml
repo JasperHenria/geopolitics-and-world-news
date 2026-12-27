@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:psc="http://podlove.org/simple-chapters">
+  <channel>
+    <title>Geopolitics and World News</title>
+    <link>https://jasperhenria.github.io/geopolitics-and-world-news/</link>
+    <atom:link href="https://jasperhenria.github.io/geopolitics-and-world-news/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-gb</language>
+    <description>Geopolitics news and world news in under ten minutes — what changed, why it matters,
+and what it costs.
+
+Every Monday, Wednesday and Friday, Jasper and Henria unpack the global politics
+shaping your world: wars and ceasefires, diplomacy and elections, sanctions and
+trade wars, energy security and shipping chokepoints, and the fallout for markets,
+prices and supply chains. Each episode includes a short explainer on why a place or
+issue matters, and an honest check on what we said to watch last time.
+
+For listeners who want foreign policy and international news explained clearly —
+without the shouting.
+
+Keywords woven in: geopolitics news, world news, global politics, foreign policy,
+international news, war and diplomacy, sanctions, trade war, energy security,
+global economy.</description>
+    <itunes:author>Jasper and Henria</itunes:author>
+    <itunes:owner>
+      <itunes:name>Jasper and Henria</itunes:name>
+      <itunes:email>jasperhenria@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://jasperhenria.github.io/geopolitics-and-world-news/cover.jpg"/>
+    <image>
+      <url>https://jasperhenria.github.io/geopolitics-and-world-news/cover.jpg</url>
+      <title>Geopolitics and World News</title>
+      <link>https://jasperhenria.github.io/geopolitics-and-world-news/</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Politics"/>
+    </itunes:category>
+    <itunes:category text="News">
+      <itunes:category text="News Commentary"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Lebanon Ceasefire Tested, Finland Missile Shootdown and Europe Gas Prices — Geopolitics Week in Review, 27 December 2026 (Bonus)</title>
+      <description>Geopolitics news and world news for the week of 21-27 December 2026: Lebanon&#x27;s ceasefire is tested as UNIFIL&#x27;s mandate ends, Finland shoots down a likely Russian cruise missile, China asserts jurisdiction east of Taiwan, Europe gas prices fall despite low storage, Suez shipping recovers while Panama tightens, eastern Congo displacement grows, and pressure on Cuba rises. Jasper and Henria explain what changed, why it matters and what it costs, with an explainer on why ceasefires collapse, a slow story on carbon borders, and what to watch in the week ahead. Bonus launch special; regular Monday, Wednesday and Friday episodes start tomorrow.
+
+Chapters:
+00:00 Intro: the map in 30 seconds
+00:39 Lebanon ceasefire tested, UNIFIL mandate ends
+02:08 Finland missile shootdown and NATO spillover
+03:20 China asserts jurisdiction east of Taiwan
+04:15 Europe gas prices, Russian LNG ban and UK bills
+05:50 Shipping split screen: Suez and Panama
+06:56 Eastern Congo displacement and Senegal IMF programme
+08:28 Cuba pressure: warship, tankers and diesel seizure
+09:56 Explainer: why ceasefires collapse
+11:07 Slow story: carbon borders and the week ahead
+12:29 Watchpoints and close
+
+Show notes and transcript: https://jasperhenria.github.io/geopolitics-and-world-news/2026-12-27-sunday.html</description>
+      <pubDate>Sun, 27 Dec 2026 15:13:45 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1429965060207996/4968a71e-e712-42b7-b1a6-5267ea81d8eb/ep-617f94d5-7b7d-444e-a205-53571c452d29.mp3" length="12595940" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-617f94d5-7b7d-444e-a205-53571c452d29</guid>
+      <itunes:duration>785</itunes:duration>
+      <itunes:image href="https://jasperhenria.github.io/geopolitics-and-world-news/cover.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00" title="Intro: the map in 30 seconds"/>
+        <psc:chapter start="00:00:39" title="Lebanon ceasefire tested, UNIFIL mandate ends"/>
+        <psc:chapter start="00:02:08" title="Finland missile shootdown and NATO spillover"/>
+        <psc:chapter start="00:03:20" title="China asserts jurisdiction east of Taiwan"/>
+        <psc:chapter start="00:04:15" title="Europe gas prices, Russian LNG ban and UK bills"/>
+        <psc:chapter start="00:05:50" title="Shipping split screen: Suez and Panama"/>
+        <psc:chapter start="00:06:56" title="Eastern Congo displacement and Senegal IMF programme"/>
+        <psc:chapter start="00:08:28" title="Cuba pressure: warship, tankers and diesel seizure"/>
+        <psc:chapter start="00:09:56" title="Explainer: why ceasefires collapse"/>
+        <psc:chapter start="00:11:07" title="Slow story: carbon borders and the week ahead"/>
+        <psc:chapter start="00:12:29" title="Watchpoints and close"/>
+      </psc:chapters>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>bonus</itunes:episodeType>
+    </item>
+    <!-- EPISODE 1 ITEM INSERTED AT PUBLISH TIME -->
+  </channel>
+</rss>
